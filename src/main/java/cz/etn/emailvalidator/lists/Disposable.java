@@ -6,8 +6,10 @@ import java.net.URL;
 import java.net.URLConnection;
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Scanner;
+import java.util.Set;
 
 /**
  * Created by TPa on 15.02.17.
@@ -1479,11 +1481,13 @@ public class Disposable {
 		}
 		String body = new String(baos.toByteArray(), encoding);
 
+		Set<String> current = new HashSet<>();
 		int missingCnt = 0;
 		Scanner scanner = new Scanner(body);
 		while (scanner.hasNext()) {
 			String line = scanner.nextLine();
 			if (!line.startsWith("#")) {
+				current.add(line.toLowerCase());
 				if (!disposableList.contains(line.toLowerCase()) && !excluded.contains(line.toLowerCase())) {
 					System.out.println("\"" + line.toLowerCase() + "\",");
 					missingCnt++;
@@ -1492,6 +1496,17 @@ public class Disposable {
 		}
 		scanner.close();
 		System.out.println("Missing " + missingCnt + " domains");
+
+		System.out.println();
+		System.out.println("Domains no longer on the blocklist:");
+		int removedCnt = 0;
+		for (String domain : disposableList) {
+			if (!current.contains(domain.toLowerCase())) {
+				System.out.println("\"" + domain + "\",");
+				removedCnt++;
+			}
+		}
+		System.out.println("No longer listed " + removedCnt + " domains");
 	}
 
 	public static void main(String[] args) throws Exception {
