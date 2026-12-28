@@ -27,11 +27,11 @@
         {
           "name": "email-validator-1.4.0.jar",
           "url": "email-validator-1.4.0.jar",
-          "size": 76925,
-          "sha512": "d5fc7753f5fe98de9d7dd15a84c3dd667813f1399fdbef62f6efc69063057e3dc1446cdd2b1087d730b09f1b416778576888fa9d9d274c1623e2b71c2acf031b",
-          "sha256": "af452763530154c0968d4a40fe6139c3ac7fb445589c5fb21f9eac2cad2dfa5a",
-          "sha1": "8208f467474292a9130b68ff106a48d4d5fea5eb",
-          "md5": "52e6d9916c794064e05413f859a4703e"
+          "size": 77207,
+          "sha512": "a7b6a3fe83c1fc268d6f09fd49e3c92b9165002366673605dadde6ff0b0a65a76d639a20072674e1aba6a76c16461372bfd73231f9579445d83d1f53c9a84f8d",
+          "sha256": "84a47dc929912e6f9689f98e55312dac0edb1357219884292acbc072f48a28c2",
+          "sha1": "3c9b5c97d46a92f454b1c890c0deb6e80fff6080",
+          "md5": "d5160cfbce5554634e611d883f02b64a"
         }
       ]
     },
@@ -48,11 +48,11 @@
         {
           "name": "email-validator-1.4.0.jar",
           "url": "email-validator-1.4.0.jar",
-          "size": 76925,
-          "sha512": "d5fc7753f5fe98de9d7dd15a84c3dd667813f1399fdbef62f6efc69063057e3dc1446cdd2b1087d730b09f1b416778576888fa9d9d274c1623e2b71c2acf031b",
-          "sha256": "af452763530154c0968d4a40fe6139c3ac7fb445589c5fb21f9eac2cad2dfa5a",
-          "sha1": "8208f467474292a9130b68ff106a48d4d5fea5eb",
-          "md5": "52e6d9916c794064e05413f859a4703e"
+          "size": 77207,
+          "sha512": "a7b6a3fe83c1fc268d6f09fd49e3c92b9165002366673605dadde6ff0b0a65a76d639a20072674e1aba6a76c16461372bfd73231f9579445d83d1f53c9a84f8d",
+          "sha256": "84a47dc929912e6f9689f98e55312dac0edb1357219884292acbc072f48a28c2",
+          "sha1": "3c9b5c97d46a92f454b1c890c0deb6e80fff6080",
+          "md5": "d5160cfbce5554634e611d883f02b64a"
         }
       ]
     },
@@ -68,11 +68,11 @@
         {
           "name": "email-validator-1.4.0-sources.jar",
           "url": "email-validator-1.4.0-sources.jar",
-          "size": 38565,
-          "sha512": "3aaa08dcc9322374023e14bb8fc151baf71bef0d6bc4e35f6735fbb115720ab841c1c8a256541ce25898bdfd09153bb608fc669029ba0e398de3bc13ee38ef46",
-          "sha256": "20dc881e7e66812b42ce6277a3a0c2d217d4f9dbc644656a61fda5afe27bcd56",
-          "sha1": "c3d2148e03b9439a0220a4d313111a2c1e783d37",
-          "md5": "61abbe5573044a44ff2975b40d7d27d2"
+          "size": 38694,
+          "sha512": "1f2af0168098edf98d7d1646aea616d32aedcb1e4724deefa2b4e5029559a94448b908bb788f131b60abd7ae57d2266e9a95c2df17f7e868af85e259b205f62c",
+          "sha256": "bddb29a6650bfbc732a3794ddfe5c2d2dcf3b3b4a5fc9ada2af641e1809c790b",
+          "sha1": "babe03449a6224e84b520d932e27e35db5a25e4a",
+          "md5": "1eec424ce613a4fdeb2bddcaa31fdbc9"
         }
       ]
     },
@@ -88,11 +88,11 @@
         {
           "name": "email-validator-1.4.0-javadoc.jar",
           "url": "email-validator-1.4.0-javadoc.jar",
-          "size": 382795,
-          "sha512": "45fd6b19c43924fb68b2bb31e1ef07016fbdb88c8f7d27c578cc3677346130a8e5bc6758f5caab195dbae329da3237c98d2b317588b6d69efec20edc18bf46fd",
-          "sha256": "71cb567628bcfc9d387c1220d8a34a0ed8132a76611bb5f2fe9207b67c021b86",
-          "sha1": "50f1080523b5e5eb6f3c8502b486de9d9cd743b5",
-          "md5": "424badf57b3ede824e5a3d9b1daa0554"
+          "size": 382796,
+          "sha512": "70f242898e38c07faf2ce396378f11b6e8ed3b3b99e1100e64890caa205d6d24dd411d05fee70605f0b10fa0273706da3f5cdf47b52150227158d472bb08d1ce",
+          "sha256": "04327a45d0704a97f052a87b2c410cbb748588068546c2ce93b092a7050d361b",
+          "sha1": "12b42143b3fe2461cc8f9361ebd803188d464ec9",
+          "md5": "d1ad776949d744d366ae28a76c12ae7f"
         }
       ]
     }
